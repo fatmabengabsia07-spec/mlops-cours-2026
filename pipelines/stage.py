@@ -54,7 +54,7 @@ def execute(module: str, args, workdir: Path, env: dict | None = None) -> None:
     run_env["DATASET_CONFIG"] = str(config)
     cmd = [sys.executable, "-m", module, *map(str, args)]
     print("+", " ".join(cmd), flush=True)
-    subprocess.run(cmd, cwd=workdir, env=run_env, check=True)  # NOSONAR : liste d'arguments, sans shell, module limité à src.*
+    subprocess.run(cmd, cwd=workdir, env=run_env, check=True)  # NOSONAR : sans shell, module src.*
 
 
 def run_stage(module: str, args=(), inputs=None, outputs=None, env=None) -> None:

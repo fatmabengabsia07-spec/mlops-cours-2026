@@ -221,16 +221,17 @@ def detect_drift(
     from pathlib import Path
 
     from pipelines.stage import run_stage
-    from src.detect_drift import (
-        CURRENT_CSV, REFERENCE_CSV, REPORT_HTML, REPORT_JSON, REPORT_MD
-    )
+    from src.detect_drift import CURRENT_CSV, REFERENCE_CSV, REPORT_HTML, REPORT_JSON, REPORT_MD
 
     args = [
         str(REFERENCE_CSV),
         str(CURRENT_CSV),
-        "--ks-alpha", ks_alpha,
-        "--psi-threshold", psi_threshold,
-        "--drift-share", drift_share,
+        "--ks-alpha",
+        ks_alpha,
+        "--psi-threshold",
+        psi_threshold,
+        "--drift-share",
+        drift_share,
     ]
 
     if not fail_on_drift:
@@ -269,8 +270,8 @@ def validate_model(
     from pathlib import Path
 
     from pipelines.stage import run_stage
-    from src.train import MODEL_DIR, TRAIN_CSV, TEST_CSV
-    from src.validate_model import REPORT_HTML, REPORT_JSON, JUNIT_XML
+    from src.train import MODEL_DIR, TEST_CSV, TRAIN_CSV
+    from src.validate_model import JUNIT_XML, REPORT_HTML, REPORT_JSON
 
     run_stage(
         "src.validate_model",
