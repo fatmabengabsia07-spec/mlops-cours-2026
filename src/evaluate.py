@@ -17,6 +17,7 @@ from src.train import MODEL_DIR, TEST_CSV, compute_metrics
 
 METRICS_JSON = Path("reports/metrics.json")
 
+
 def main() -> None:
     cfg = load_config()
     X_test, y_test = cfg.read_xy(TEST_CSV)
@@ -35,6 +36,7 @@ def main() -> None:
     METRICS_JSON.parent.mkdir(parents=True, exist_ok=True)
     METRICS_JSON.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(f"{cfg.primary_metric} = {report[cfg.primary_metric]} -> {METRICS_JSON}")
+
 
 if __name__ == "__main__":
     main()
