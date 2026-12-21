@@ -147,5 +147,14 @@ scoring-model   http://scoring-model-predictor.scoring.example.com   True       
   le fichier `/tmp/dashboards/scoring-overview.json` est présent dans le conteneur
   `grafana-sc-dashboard` (sidecar), qui l'écrit depuis la ConfigMap `scoring-dashboards`.
 
-> Note : les captures d'écran (dashboard, alerte, webhook, gate) ne sont pas jointes à ce rapport.
-> Les preuves correspondantes sont les sorties de commandes citées dans les sections 3 à 5.
+
+## Captures
+
+Dashboard `scoring-overview` en trafic normal (révision 00009, 14,5 req/s, 100 % de succès,
+drift : 0 variable en dérive) :
+
+![Dashboard en trafic normal](m7/captures/dashboard-normal.png)
+
+Règles d'alerte chargées dans Prometheus (groupe `scoring.alerts`) :
+
+![Alertes Prometheus](m7/captures/alerte-prometheus.png)
