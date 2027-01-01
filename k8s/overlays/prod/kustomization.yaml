@@ -12,3 +12,11 @@ images:
     newTag: "2.1.10"
 patches:
   - path: canary.yaml
+  # Lab 8 : identité minimale de l'API (prod seulement : scoring-sa n'existe que dans scoring)
+  - target:
+      kind: InferenceService
+      name: scoring-model
+    patch: |-
+      - op: add
+        path: /spec/predictor/serviceAccountName
+        value: scoring-sa
