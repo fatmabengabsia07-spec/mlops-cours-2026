@@ -1,7 +1,7 @@
-No settings file detected at /home/fatma/mlops-cours-2026/modelscan-settings.toml. Using defaults. 
+No settings file detected at /home/maram/mlops-cours-2026/modelscan-settings.toml. Using defaults. 
 
-Scanning /home/fatma/mlops-cours-2026/packaging/scan-demo/malicious.pkl using modelscan.scanners.PickleUnsafeOpScan model scan
-Scanning /home/fatma/mlops-cours-2026/packaging/scan-demo/model.pkl using modelscan.scanners.PickleUnsafeOpScan model scan
+Scanning /home/maram/mlops-cours-2026/packaging/scan-demo/model.pkl using modelscan.scanners.PickleUnsafeOpScan model scan
+Scanning /home/maram/mlops-cours-2026/packaging/scan-demo/malicious.pkl using modelscan.scanners.PickleUnsafeOpScan model scan
 
 --- Summary ---
 
@@ -21,7 +21,7 @@ Total Issues By Severity:
 Unsafe operator found:
   - Severity: CRITICAL
   - Description: Use of unsafe operator 'system' from module 'posix'
-  - Source: /home/fatma/mlops-cours-2026/packaging/scan-demo/malicious.pkl
+  - Source: /home/maram/mlops-cours-2026/packaging/scan-demo/malicious.pkl
 
 --- Skipped --- 
 
